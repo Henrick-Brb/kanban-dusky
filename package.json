@@ -1,0 +1,20 @@
+{
+  "name": "kanban-dusky",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:pc": "npx cypress open",
+    "test:pc": "npx cypress run",
+    "allure-report": "allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "allure-cypress": "^3.3.3",
+    "cypress": "^14.5.4",
+    "cypress-xpath": "^2.0.1"
+  }
+}

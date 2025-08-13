@@ -1,0 +1,56 @@
+1. Criar uma nova lista usando “Adicionar outra lista”.
+
+Ação:
+Clicar no botão “Adicionar outra lista”, digitar o nome da nova lista e confirmar a criação.
+
+Resultado Esperado:
+A nova lista aparece no quadro com o nome informado e pronta para adicionar tarefas.
+
+---
+
+2. Criar uma nova tarefa usando “Adicionar Tarefa” dentro de uma lista existente.
+
+Ação:
+Dentro de uma lista existente, clicar em “Adicionar Tarefa”, digitar o nome da tarefa e confirmar.
+
+Resultado Esperado:
+A tarefa é adicionada ao final da lista e aparece com o nome correto.
+
+---
+
+3. Editar o nome de uma tarefa.
+
+Ação:
+Selecionar uma tarefa, clicar para editar o nome, alterar o texto e salvar.
+
+Resultado Esperado:
+O nome da tarefa é atualizado e exibido corretamente dentro da lista.
+
+---
+4. Excluir uma tarefa individual.
+
+Ação:
+Selecionar uma tarefa e clicar na opção de excluir, confirmando a exclusão.
+
+Resultado Esperado:
+A tarefa é removida da lista e não aparece mais no quadro.
+
+---
+
+5. Excluir lista com tarefas e confirmar remoção completa.
+
+Ação:
+Selecionar uma lista que contém tarefas, clicar para excluir a lista e confirmar a exclusão.
+
+Resultado Esperado:
+A lista e todas as tarefas dentro dela são removidas do quadro, sem deixar dados residuais.
+
+---
+
+6. Atualizar a página e verificar se dados persistem.
+
+Ação:
+Atualizar (recarregar) a página após criar listas e tarefas.
+
+Resultado Esperado:
+Todas as listas e tarefas previamente criadas continuam visíveis e com os nomes corretos, confirmando a persistência
