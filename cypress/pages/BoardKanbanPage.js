@@ -9,10 +9,8 @@ class BoardKanbanPage {
         createTaskButton: () => cy.xpath("//button[contains(text(), 'Enviar')]"),
         editTaskField: () => cy.xpath("//button[contains(text(), 'Editar Nome da task')]/../../input"),
         editTaskButton: () => cy.xpath("//button[contains(text(), 'Editar Nome da task')]"),
-
         wireframeCard: () => cy.xpath("//p[text()='Wireframe das telas']/ancestor::div[@draggable='true']"),
         uxReviewCard: () => cy.xpath("//p[text()='UX Review']/ancestor::div[@draggable='true']"),
-
         ToDoHeader: () => cy.xpath("//h1[contains(@class, 'board-header-title') and contains(text(), '📝  To Do')]"),
         trashIcon: () => cy.get('svg.trash'),
         trashListIcon: () => cy.get('svg[width="16"][height="16"]'),
@@ -82,8 +80,5 @@ class BoardKanbanPage {
     }
 
 }
-
-
-
 
 module.exports = new BoardKanbanPage();
